@@ -2108,6 +2108,17 @@ main > #families .family-card {
     border: 2px solid #c49a50 !important;
     outline: 1px solid #e8c77e !important;
   }
-}
+/* CHANGE GREEN OUTER FRAME TO GOLD */
 
+@media screen and (max-width: 600px) {
+  #invitation.invitation-section {
+    background: #c49a50 !important;
+  }
+
+  #invitation .invitation-card {
+    background: #e3f3fa !important;
+    border: 2px solid #c49a50 !important;
+    outline: 1px solid #e8c77e !important;
+  }
+}
 
