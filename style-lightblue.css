@@ -1982,5 +1982,27 @@ footer {
       #d9f2ff
     ) !important;
   }
+  /* FINAL FIX — LIGHT BLUE ISLAMIC ARCH HERO */
+
+.hero {
+  background-image: url("./hero-bg-lightblue.png?v=6") !important;
+  background-position: center center !important;
+  background-size: cover !important;
+  background-repeat: no-repeat !important;
+  background-color: #b9e7ff !important;
+  position: relative;
+  isolation: isolate;
+}
+
+.hero::before,
+.hero::after {
+  display: none !important;
+  content: none !important;
+}
+
+.hero .hero-content {
+  position: relative;
+  z-index: 5;
+}
 }
 
