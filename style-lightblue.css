@@ -2004,7 +2004,8 @@ footer {
   position: relative;
   z-index: 5;
 }
-/* NEXT FOUR PAGES — SKY BLUE & GOLD */
+
+/* FINAL OVERRIDES — SKY BLUE & GOLD */
 
 #invitation,
 #date,
@@ -2012,107 +2013,68 @@ footer {
 #events {
   background: linear-gradient(
     145deg,
-    #c8ecff 0%,
-    #a4dcf8 55%,
-    #d9f2ff 100%
+    #c8ecff,
+    #a4dcf8,
+    #d9f2ff
   ) !important;
-  background-color: #b9e7ff !important;
   color: #174f78 !important;
 }
 
-/* Headings and text */
-#invitation h2,
-#invitation h3,
-#invitation p,
-#date h2,
-#date p,
-#families h2,
-#families h3,
-#families p,
-#events h2,
-#events h3,
-#events p {
-  color: #174f78 !important;
-}
+/* GOLD OUTER FRAME — YOU ARE INVITED */
 
-/* Cards */
-#invitation .invitation-card,
-#date .countdown-box,
-#families .family-card,
-#events .event-card {
-  background: rgba(239, 249, 255, 0.92) !important;
-  border: 1px solid #c49a50 !important;
-  color: #174f78 !important;
-}
-
-/* Gold headings and accents */
-#invitation .invitation-title,
-#families .family-card h3,
-#events .event-card h3,
-#date .countdown-box span {
-  color: #a87928 !important;
-}
-/* FIX — SECOND, THIRD AND FOURTH PAGES */
-
-main > #invitation,
-main > #date,
-main > #families {
-  background: linear-gradient(
-    145deg,
-    #c8ecff 0%,
-    #a4dcf8 55%,
-    #d9f2ff 100%
-  ) !important;
-  background-color: #b9e7ff !important;
-  color: #174f78 !important;
-}
-
-main > #invitation *,
-main > #date *,
-main > #families * {
-  color: #174f78;
-}
-
-main > #invitation h2,
-main > #families h2,
-main > #families h3 {
-  color: #a87928 !important;
-}
-
-main > #invitation .invitation-card,
-main > #date .countdown-box,
-main > #families .family-card {
-  background: rgba(239, 249, 255, 0.95) !important;
-  border: 1px solid #c49a50 !important;
-}
-/* GOLDEN BORDER — YOU ARE INVITED SECTION */
-
-#invitation {
+#invitation.invitation-section {
+  background: #c49a50 !important;
   border: 2px solid #c49a50 !important;
   outline: 1px solid #e8c77e !important;
-  outline-offset: -8px !important;
+  outline-offset: -5px !important;
+  padding: 18px 10px 35px;
 }
 
 #invitation .invitation-card {
+  background: #e3f3fa !important;
+  border: 2px solid #c49a50 !important;
+  outline: 1px solid #e8c77e !important;
+  box-shadow: none !important;
+}
+
+/* INVITATION TEXT */
+
+#invitation .invitation-label,
+#invitation .invitation-text {
+  color: #174f78 !important;
+}
+
+#invitation .invitation-title,
+#invitation .invitation-mosque {
+  color: #a87928 !important;
+}
+
+#invitation .invitation-divider::before,
+#invitation .invitation-divider::after {
+  background: #c49a50 !important;
+}
+
+#invitation .invitation-divider span {
+  color: #a87928 !important;
+}
+
+/* OTHER SECTION CARDS */
+
+#date .countdown-box,
+#families .family-card,
+#events .event-card {
+  background: rgba(239, 249, 255, 0.95) !important;
   border: 1px solid #c49a50 !important;
+  color: #174f78 !important;
 }
-/* CHANGE GREEN OUTER FRAME TO GOLD */
+
+/* MOBILE */
 
 @media screen and (max-width: 600px) {
   #invitation.invitation-section {
     background: #c49a50 !important;
-  }
-
-  #invitation .invitation-card {
-    background: #e3f3fa !important;
     border: 2px solid #c49a50 !important;
     outline: 1px solid #e8c77e !important;
-  }
-/* CHANGE GREEN OUTER FRAME TO GOLD */
-
-@media screen and (max-width: 600px) {
-  #invitation.invitation-section {
-    background: #c49a50 !important;
   }
 
   #invitation .invitation-card {
@@ -2121,4 +2083,3 @@ main > #families .family-card {
     outline: 1px solid #e8c77e !important;
   }
 }
-
