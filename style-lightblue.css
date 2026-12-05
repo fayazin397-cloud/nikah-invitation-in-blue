@@ -2201,70 +2201,46 @@ section#date.countdown-section {
   color: #a87928 !important;
 }
 
-/* WITH THE BLESSINGS OF OUR FAMILY — SKY BLUE & GOLD */
+/* FINAL OVERRIDE — FAMILY SECTION SKY BLUE & GOLD */
 
-#families.families-section {
-  background: linear-gradient(
-    145deg,
-    #c8ecff 0%,
-    #a4dcf8 50%,
-    #d9f2ff 100%
-  ) !important;
-
+html body main section#families.families-section {
+  background: linear-gradient(145deg, #c8ecff, #a4dcf8, #d9f2ff) !important;
   border: 4px solid #c49a50 !important;
   outline: 2px solid #e8c77e !important;
   outline-offset: -10px !important;
-
-  color: #174f78 !important;
-  box-sizing: border-box !important;
   box-shadow: none !important;
+  color: #174f78 !important;
 }
 
 /* FAMILY CARDS */
-
-#families .family-card {
-  background: linear-gradient(
-    145deg,
-    #eaf7ff,
-    #d5efff
-  ) !important;
-
+html body main section#families.families-section .family-card {
+  background: linear-gradient(145deg, #eaf7ff, #d5efff) !important;
   border: 2px solid #c49a50 !important;
   outline: 1px solid #e8c77e !important;
   box-shadow: none !important;
-
   color: #174f78 !important;
 }
 
-/* HEADINGS AND TEXT */
-
-#families h2,
-#families h3,
-#families h4 {
+/* FAMILY TEXT */
+html body main section#families.families-section h2,
+html body main section#families.families-section .family-card h3,
+html body main section#families.families-section .family-card h4 {
   color: #a87928 !important;
 }
 
-#families p,
-#families .section-label {
+html body main section#families.families-section p,
+html body main section#families.families-section .section-label {
   color: #174f78 !important;
 }
 
-/* MOBILE */
-
+/* MOBILE OVERRIDE */
 @media screen and (max-width: 600px) {
-  #families.families-section {
-    background: linear-gradient(
-      145deg,
-      #c8ecff,
-      #a4dcf8,
-      #d9f2ff
-    ) !important;
-
+  html body main section#families.families-section {
+    background: linear-gradient(145deg, #c8ecff, #a4dcf8, #d9f2ff) !important;
     border: 4px solid #c49a50 !important;
-    outline: 2px solid #e8c77e !important;
   }
 
-  #families .family-card {
+  html body main section#families.families-section .family-card {
     background: #eaf7ff !important;
     border: 2px solid #c49a50 !important;
   }
