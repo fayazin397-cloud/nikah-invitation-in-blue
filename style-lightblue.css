@@ -2085,6 +2085,17 @@ main > #families .family-card {
   background: rgba(239, 249, 255, 0.95) !important;
   border: 1px solid #c49a50 !important;
 }
+/* GOLDEN BORDER — YOU ARE INVITED SECTION */
+
+#invitation {
+  border: 2px solid #c49a50 !important;
+  outline: 1px solid #e8c77e !important;
+  outline-offset: -8px !important;
+}
+
+#invitation .invitation-card {
+  border: 1px solid #c49a50 !important;
+}
 }
 
 
