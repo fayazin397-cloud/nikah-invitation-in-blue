@@ -2052,6 +2052,39 @@ footer {
 #date .countdown-box span {
   color: #a87928 !important;
 }
+/* FIX — SECOND, THIRD AND FOURTH PAGES */
+
+main > #invitation,
+main > #date,
+main > #families {
+  background: linear-gradient(
+    145deg,
+    #c8ecff 0%,
+    #a4dcf8 55%,
+    #d9f2ff 100%
+  ) !important;
+  background-color: #b9e7ff !important;
+  color: #174f78 !important;
+}
+
+main > #invitation *,
+main > #date *,
+main > #families * {
+  color: #174f78;
+}
+
+main > #invitation h2,
+main > #families h2,
+main > #families h3 {
+  color: #a87928 !important;
+}
+
+main > #invitation .invitation-card,
+main > #date .countdown-box,
+main > #families .family-card {
+  background: rgba(239, 249, 255, 0.95) !important;
+  border: 1px solid #c49a50 !important;
+}
 }
 
 
