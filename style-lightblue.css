@@ -2004,5 +2004,54 @@ footer {
   position: relative;
   z-index: 5;
 }
+/* NEXT FOUR PAGES — SKY BLUE & GOLD */
+
+#invitation,
+#date,
+#families,
+#events {
+  background: linear-gradient(
+    145deg,
+    #c8ecff 0%,
+    #a4dcf8 55%,
+    #d9f2ff 100%
+  ) !important;
+  background-color: #b9e7ff !important;
+  color: #174f78 !important;
 }
+
+/* Headings and text */
+#invitation h2,
+#invitation h3,
+#invitation p,
+#date h2,
+#date p,
+#families h2,
+#families h3,
+#families p,
+#events h2,
+#events h3,
+#events p {
+  color: #174f78 !important;
+}
+
+/* Cards */
+#invitation .invitation-card,
+#date .countdown-box,
+#families .family-card,
+#events .event-card {
+  background: rgba(239, 249, 255, 0.92) !important;
+  border: 1px solid #c49a50 !important;
+  color: #174f78 !important;
+}
+
+/* Gold headings and accents */
+#invitation .invitation-title,
+#families .family-card h3,
+#events .event-card h3,
+#date .countdown-box span {
+  color: #a87928 !important;
+}
+}
+
 
