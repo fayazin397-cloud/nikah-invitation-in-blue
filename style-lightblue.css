@@ -1,0 +1,1777 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@400;500;600;700&family=Poppins:wght@300;400;500&display=swap');
+
+:root {
+  --green: #073b30;
+  --dark: #032820;
+  --gold: #d6b36b;
+
+  --ivory: #f5ecd9;
+  --text: #f8efd9;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--green);
+  color: var(--text);
+  font-family: 'Poppins', sans-serif;
+  line-height: 1.8;
+}
+
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(3, 40, 32, 0.96);
+  border-bottom: 1px solid rgba(214,179,107,.35);
+  padding: 18px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-family: 'Amiri', serif;
+  font-size: 27px;
+  color: var(--gold);
+}
+
+.navbar a {
+  color: var(--gold);
+  text-decoration: none;
+}
+
+section {
+  min-height: 75vh;
+  padding: 100px 8%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  border-bottom: 1px solid rgba(214,179,107,.25);
+  position: relative;
+}
+
+.hero {
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse at center,
+    rgba(35,104,76,.55), transparent 70%),
+    linear-gradient(145deg, #063c30, #021d18);
+  border: 12px double rgba(214,179,107,.4);
+  margin: 12px;
+}
+
+.hero::before {
+  content: "☾";
+  position: absolute;
+  top: 40px;
+  font-size: 55px;
+  color: var(--gold);
+}
+
+.bismillah {
+  font-family: 'Amiri', serif;
+  font-size: clamp(24px, 5vw, 38px);
+  color: var(--gold);
+  margin-bottom: 35px;
+}
+
+.subtitle, .section-label {
+  color: var(--gold);
+  letter-spacing: 3px;
+  font-size: 12px;
+  margin-bottom: 20px;
+}
+
+h1, h2, h3 {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 500;
+  color: var(--gold);
+  line-height: 1.2;
+}
+
+h1 {
+  font-size: clamp(48px, 10vw, 90px);
+}
+
+h2 {
+  font-size: clamp(38px, 7vw, 65px);
+  margin-bottom: 25px;
+}
+
+h3 {
+  font-size: 32px;
+  margin: 25px 0 10px;
+}
+
+.ampersand {
+  font-family: 'Cormorant Garamond', serif;
+  color: var(--ivory);
+  font-size: 42px;
+  margin: 10px;
+}
+
+.tagline {
+  margin: 30px 0;
+  color: var(--ivory);
+}
+
+.gold-button {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 16px 35px;
+  background: var(--gold);
+  color: var(--dark);
+  text-decoration: none;
+  border-radius: 4px;
+  transition: .3s;
+}
+
+.gold-button:hover {
+  background: var(--ivory);
+  transform: translateY(-4px);
+}
+
+section p {
+  max-width: 650px;
+  margin: 10px auto;
+  color: var(--ivory);
+}
+
+#invitation, #date, #events, #location {
+  background: linear-gradient(160deg, #0a493a, #042c23);
+}
+
+#families, #closing {
+  background: linear-gradient(160deg, #f3e6ca, #dfc99d);
+  color: #26382b;
+}
+
+#families h2, #closing h2 {
+  color: #80602b;
+}
+
+#families p, #closing p {
+  color: #403522;
+}
+
+footer {
+  padding: 35px 15px;
+  text-align: center;
+  color: var(--gold);
+  background: var(--dark);
+}
+
+@media (max-width: 600px) {
+  .navbar {
+    padding: 14px 5%;
+  }
+
+  section {
+    padding: 75px 7%;
+    min-height: 70vh;
+  }
+
+  .hero {
+    min-height: 95vh;
+    margin: 6px;
+  }
+}
+
+/* Scroll reveal animation */
+
+.reveal {
+  opacity: 0;
+  transform: translateY(35px);
+  transition: opacity 1s ease, transform 1s ease;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Family and event cards */
+
+.family-card,
+.event-card {
+  width: 100%;
+  max-width: 700px;
+  padding: 30px 22px;
+  margin: 20px auto;
+  border: 1px solid rgba(214,179,107,.65);
+  border-radius: 8px;
+  background: rgba(0,0,0,.13);
+  box-shadow: 0 10px 30px rgba(0,0,0,.15);
+}
+
+.family-card h3,
+.event-card h3 {
+  color: var(--gold);
+  margin: 12px 0;
+}
+
+.event-card span {
+  color: var(--gold);
+  letter-spacing: 2px;
+  font-size: 13px;
+}
+
+.family-card p,
+.event-card p {
+  line-height: 2;
+}
+
+/* Wedding venue cards */
+
+.venue-card {
+  width: 100%;
+  max-width: 700px;
+  padding: 35px 20px;
+  margin: 22px auto;
+  border: 1px solid var(--gold);
+  border-radius: 10px;
+  background: rgba(0,0,0,.18);
+}
+
+.venue-card h3 {
+  margin: 12px 0;
+}
+
+.venue-card .gold-button {
+  margin-top: 20px;
+}
+
+/* Nikah Countdown */
+
+.countdown-section {
+  background:
+    radial-gradient(circle at center,
+    #155343, #032820);
+}
+
+.countdown-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  width: 100%;
+  max-width: 650px;
+  margin: 35px auto;
+}
+
+.countdown-box {
+  border: 1px solid var(--gold);
+  padding: 22px 8px;
+  background: rgba(0,0,0,.18);
+  border-radius: 8px;
+}
+
+.countdown-box span {
+  display: block;
+  color: var(--gold);
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(28px, 6vw, 48px);
+}
+
+.countdown-box small {
+  color: var(--ivory);
+  font-size: 11px;
+  letter-spacing: 1px;
+}
+
+@media(max-width: 450px) {
+  .countdown-container {
+    gap: 6px;
+  }
+
+  .countdown-box {
+    padding: 15px 3px;
+  }
+}
+
+/* Royal Islamic Welcome Design */
+
+.hero {
+  overflow: hidden;
+  border: 2px solid var(--gold);
+  outline: 1px solid rgba(214,179,107,.4);
+  outline-offset: -12px;
+  background:
+    radial-gradient(ellipse at 50% 40%,
+    #17634a 0%, #073b30 50%, #021d18 100%);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  animation: welcome 2s ease both;
+}
+
+.moon {
+  position: absolute;
+  top: 8%;
+  right: 12%;
+  font-size: 85px;
+  color: var(--gold);
+  animation: moonGlow 3s infinite alternate;
+}
+
+.lantern {
+  position: absolute;
+  top: 20%;
+  font-size: 42px;
+  animation: lanternSwing 4s ease-in-out infinite;
+  transform-origin: top center;
+}
+
+.lantern-left {
+  left: 8%;
+}
+
+.lantern-right {
+  right: 8%;
+  animation-delay: 1s;
+}
+
+.gold-line {
+  width: 120px;
+  height: 2px;
+  background: var(--gold);
+  margin: 20px auto;
+}
+
+.hero-date {
+  color: var(--gold);
+  letter-spacing: 4px;
+  margin-top: 25px;
+}
+
+@keyframes welcome {
+  from {
+    opacity: 0;
+    transform: translateY(35px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes moonGlow {
+  from { opacity: .65; }
+  to { opacity: 1; }
+}
+
+@keyframes lanternSwing {
+  0%, 100% { transform: rotate(-7deg); }
+  50% { transform: rotate(7deg); }
+}
+
+@media(max-width: 600px) {
+  .moon {
+    font-size: 60px;
+  }
+
+  .lantern {
+    font-size: 28px;
+    top: 13%;
+  }
+
+  .hero-date {
+    letter-spacing: 2px;
+  }
+}
+
+/* Islamic Dua Section */
+
+#blessings {
+  background:
+    radial-gradient(circle, #155343, #032820);
+}
+
+.dua-card {
+  width: 100%;
+  max-width: 750px;
+  padding: 35px 22px;
+  border: 1px solid var(--gold);
+  border-radius: 12px;
+  background: rgba(0,0,0,.16);
+}
+
+.arabic-dua {
+  font-family: 'Amiri', serif;
+  font-size: clamp(28px, 6vw, 45px);
+  line-height: 2;
+  color: var(--gold);
+  margin-bottom: 25px;
+}
+
+.dua-card h3 {
+  font-size: 25px;
+}
+
+/* Original Invitation */
+
+.original-card {
+  width: 100%;
+  max-width: 650px;
+  margin: 25px auto;
+  padding: 20px;
+  border: 1px solid var(--gold);
+  border-radius: 12px;
+}
+
+.invitation-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+  margin-bottom: 20px;
+}
+
+
+/* Language Switcher */
+
+.language-switcher {
+  position: relative;
+  z-index: 95;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 15px 8px;
+  background: #032820;
+  border-bottom: 1px solid var(--gold);
+}
+
+.language-switcher button {
+  background: transparent;
+  color: var(--gold);
+  border: 1px solid var(--gold);
+  padding: 9px 17px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-family: inherit;
+  transition: .3s ease;
+}
+
+.language-switcher button:hover {
+  background: var(--gold);
+  color: #032820;
+}
+
+.language-switcher button:focus {
+  outline: 2px solid var(--ivory);
+  outline-offset: 3px;
+}
+
+/* RSVP Section */
+
+#rsvp {
+  background: radial-gradient(circle, #155343, #032820);
+}
+
+#rsvpForm {
+  max-width: 550px;
+  margin: 30px auto;
+  padding: 28px 22px;
+  border: 1px solid var(--gold);
+  border-radius: 12px;
+  background: rgba(0,0,0,.15);
+  text-align: left;
+}
+
+#rsvpForm label {
+  display: block;
+  color: var(--gold);
+  margin: 18px 0 8px;
+}
+
+#rsvpForm input,
+#rsvpForm select {
+  width: 100%;
+  padding: 14px;
+  background: #073B30;
+  color: #fff;
+  border: 1px solid var(--gold);
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+#rsvpForm .gold-button {
+  width: 100%;
+  margin-top: 25px;
+}
+
+/* RSVP Layout Fix */
+
+#rsvp {
+  background: radial-gradient(circle, #155343, #032820) !important;
+  color: #f8edcf;
+  padding: 90px 20px;
+  text-align: center;
+}
+
+#rsvpForm {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 12px;
+  max-width: 520px;
+  width: 100%;
+  margin: 35px auto;
+  padding: 30px;
+  box-sizing: border-box;
+  background: rgba(0, 0, 0, 0.18);
+  border: 1px solid #c9a45c;
+  border-radius: 12px;
+  text-align: left;
+}
+
+#rsvpForm label {
+  display: block !important;
+  color: #e8cc91;
+  margin-top: 12px;
+}
+
+#rsvpForm input,
+#rsvpForm select {
+  display: block !important;
+  width: 100% !important;
+  box-sizing: border-box;
+  padding: 14px;
+  background: #073b30;
+  color: white;
+  border: 1px solid #c9a45c;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+#rsvpForm button {
+  width: 100%;
+  padding: 16px;
+  margin-top: 20px;
+  background: #d6b36b;
+  color: #17382d;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+/* Wedding Events Timeline */
+
+#events {
+  background: radial-gradient(circle, #155343, #032820);
+  padding: 90px 20px;
+  text-align: center;
+  color: #f8edcf;
+}
+
+#events h2 {
+  color: #e8cc91;
+  font-size: clamp(32px, 5vw, 48px);
+  margin: 20px 0;
+}
+
+.events-intro {
+  max-width: 550px;
+  margin: 0 auto 45px;
+  line-height: 1.8;
+  color: #e5dcc8;
+}
+
+.event-card {
+  max-width: 650px;
+  margin: 30px auto;
+  padding: 35px 25px;
+  border: 1px solid #c9a45c;
+  border-radius: 12px;
+  background: rgba(0, 0, 0, 0.18);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease;
+}
+
+.event-card:hover {
+  transform: translateY(-5px);
+}
+
+.event-date {
+  color: #d6b36b;
+  font-size: 13px;
+  letter-spacing: 2px;
+  line-height: 1.8;
+}
+
+.event-card h3 {
+  color: #f5e6bd;
+  font-size: 32px;
+  margin: 20px 0 12px;
+}
+
+.event-time {
+  color: #d6b36b;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.event-card p {
+  color: #e8e0d0;
+  line-height: 1.8;
+}
+
+@media (max-width: 600px) {
+  #events {
+    padding: 65px 16px;
+  }
+
+  .event-card {
+    padding: 28px 18px;
+  }
+
+  .event-card h3 {
+    font-size: 27px;
+  }
+}
+
+/* Wedding Venue Section */
+
+#venues {
+  background: #052d25;
+  padding: 85px 20px;
+  text-align: center;
+  color: #f8edcf;
+}
+
+#venues h2 {
+  color: #e8cc91;
+  font-size: clamp(32px, 5vw, 46px);
+  margin: 20px 0;
+}
+
+.venue-intro {
+  line-height: 1.8;
+  margin-bottom: 40px;
+}
+
+.venue-card {
+  max-width: 620px;
+  margin: 30px auto;
+  padding: 35px 25px;
+  border: 1px solid #c9a45c;
+  border-radius: 12px;
+  background: rgba(255,255,255,0.035);
+}
+
+.venue-card h3 {
+  color: #f5e6bd;
+  font-size: 30px;
+}
+
+.venue-card h4 {
+  color: #d6b36b;
+  font-size: 21px;
+}
+
+.venue-card p {
+  line-height: 1.9;
+}
+
+.map-button {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 14px 25px;
+  border: 1px solid #d6b36b;
+  border-radius: 6px;
+  color: #f5e6bd;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.map-button:hover {
+  background: #d6b36b;
+  color: #073b30;
+}
+
+
+/* ROYAL ISLAMIC NIKAH WELCOME SCREEN */
+
+.hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  box-sizing: border-box;
+  min-height: 100vh;
+  margin: 12px;
+  padding: 65px 20px;
+  border: 2px solid #d6b36b;
+  outline: 1px solid rgba(255,220,150,.55);
+  outline-offset: -12px;
+
+  background:
+    radial-gradient(ellipse at 50% 42%,
+      rgba(36,126,83,.48), transparent 55%),
+    radial-gradient(circle at 50% 100%,
+      rgba(194,145,65,.12), transparent 45%),
+    repeating-linear-gradient(45deg,
+      rgba(226,190,112,.055) 0 1px,
+      transparent 1px 28px),
+    repeating-linear-gradient(-45deg,
+      rgba(226,190,112,.055) 0 1px,
+      transparent 1px 28px),
+    linear-gradient(145deg,#07513d,#03291f 60%,#011711);
+}
+
+/* Grand golden arch */
+.hero::before {
+  content: "";
+  position: absolute;
+  z-index: 0;
+  pointer-events: none;
+  width: min(82%, 820px);
+  height: 86%;
+  top: 7%;
+  left: 50%;
+  transform: translateX(-50%);
+  border: 2px solid rgba(224,185,105,.75);
+  border-radius: 50% 50% 5px 5px / 28% 28% 5px 5px;
+  box-shadow:
+    inset 0 0 0 8px rgba(224,185,105,.08),
+    inset 0 0 0 10px rgba(224,185,105,.22),
+    0 0 35px rgba(224,185,105,.16);
+}
+
+/* Fine ornamental background */
+.hero::after {
+  content: "";
+  position: absolute;
+  z-index: 0;
+  inset: 18px;
+  pointer-events: none;
+  opacity: .28;
+  background:
+    radial-gradient(circle at 12% 15%, #e8c77e 1px, transparent 2px),
+    radial-gradient(circle at 88% 15%, #e8c77e 1px, transparent 2px),
+    radial-gradient(circle at 12% 85%, #e8c77e 1px, transparent 2px),
+    radial-gradient(circle at 88% 85%, #e8c77e 1px, transparent 2px);
+  background-size: 100% 100%;
+  border: 1px solid rgba(214,179,107,.22);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 850px;
+  padding: 25px 15px;
+  animation: welcome 1.8s ease both;
+}
+
+.hero .bismillah {
+  color: #ffe6a8;
+  font-family: 'Amiri', serif;
+  font-size: clamp(27px, 5vw, 43px);
+  line-height: 1.8;
+  text-shadow: 0 0 22px rgba(255,208,115,.4);
+}
+
+.hero .gold-line {
+  width: 150px;
+  height: 2px;
+  margin: 22px auto;
+  background: linear-gradient(90deg,transparent,#f2d18a,transparent);
+}
+
+.hero .subtitle {
+  color: #e6c985;
+  letter-spacing: 4px;
+  font-size: 12px;
+}
+
+.hero h1 {
+  color: #fff0cf;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(38px, 7vw, 72px);
+  font-weight: 500;
+  line-height: 1.1;
+  margin: 12px 0;
+  text-shadow: 0 4px 25px rgba(0,0,0,.4);
+}
+
+.hero .ampersand {
+  color: #e5bd70;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 42px;
+  margin: 5px 0;
+}
+
+.hero .tagline {
+  color: #f1dfbd;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(19px, 3vw, 25px);
+  font-style: italic;
+}
+
+.hero .hero-date {
+  color: #f1cf86;
+  font-size: 14px;
+  letter-spacing: 5px;
+  margin: 28px 0;
+}
+
+.hero .moon {
+  z-index: 3;
+  color: #f6d58e;
+  text-shadow: 0 0 25px rgba(255,214,135,.55);
+}
+
+.hero .lantern {
+  z-index: 3;
+  filter: drop-shadow(0 0 15px rgba(255,190,90,.45));
+}
+
+.hero .gold-button {
+  display: inline-block;
+  padding: 15px 32px;
+  color: #173b2c;
+  background: linear-gradient(135deg,#f6dfaa,#c99b4e);
+  border: 1px solid #ffe8b5;
+  border-radius: 3px;
+  letter-spacing: 1px;
+  box-shadow: 0 8px 25px rgba(0,0,0,.25);
+  transition: .3s ease;
+}
+
+.hero .gold-button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 30px rgba(230,190,110,.3);
+}
+
+@media(max-width:600px) {
+  .hero {
+    min-height: 95vh;
+    margin: 6px;
+    padding: 55px 12px;
+  }
+
+  .hero::before {
+    width: 90%;
+    height: 88%;
+    top: 6%;
+  }
+
+  .hero-content {
+    padding: 20px 8px;
+  }
+
+  .hero .subtitle {
+    letter-spacing: 2px;
+    font-size: 10px;
+  }
+
+  .hero h1 {
+    font-size: clamp(36px, 10vw, 49px);
+  }
+
+  .hero .moon {
+    font-size: 55px;
+  }
+
+  .hero .lantern {
+    font-size: 27px;
+    top: 13%;
+  }
+
+  .hero .hero-date {
+    letter-spacing: 3px;
+  }
+}
+
+
+/* Elegant golden Islamic arch */
+.hero::before {
+  content: "";
+  position: absolute;
+  z-index: 0;
+  width: min(76%, 850px);
+  height: 82%;
+  top: 9%;
+  left: 50%;
+  transform: translateX(-50%);
+  border: 2px solid rgba(214,179,107,.65);
+  border-radius: 48% 48% 12px 12px / 25% 25% 12px 12px;
+  box-shadow:
+    inset 0 0 0 8px rgba(214,179,107,.07),
+    0 0 35px rgba(214,179,107,.12);
+  pointer-events: none;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 900px;
+  padding: 35px 15px;
+}
+
+.moon,
+.lantern {
+  z-index: 3;
+}
+
+.hero .bismillah {
+  color: #f8e7b5;
+  text-shadow: 0 0 18px rgba(214,179,107,.35);
+}
+
+.hero h1 {
+  color: #fff3d5;
+  text-shadow: 0 3px 20px rgba(0,0,0,.25);
+}
+
+.hero .hero-date {
+  color: #e8c77e;
+  font-weight: 600;
+}
+
+@media (max-width: 600px) {
+  .hero {
+    min-height: 95vh;
+    margin: 6px;
+  }
+
+  .hero::before {
+    width: 88%;
+    height: 85%;
+    top: 7%;
+  }
+
+  .hero-content {
+    padding: 25px 8px;
+  }
+}
+
+/* NEW LUXURY ISLAMIC HERO BACKGROUND */
+
+.hero {
+  position: relative;
+  isolation: isolate;
+  min-height: 100vh;
+  min-height: 100svh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  overflow: hidden;
+  box-sizing: border-box;
+
+  background:
+    linear-gradient(
+      rgba(0, 20, 14, 0.18),
+      rgba(0, 20, 14, 0.30)
+    ),
+    url("hero-bg.png?v=2") center center / cover no-repeat !important;
+}
+
+/* Remove the old CSS arch because the artwork has its own arch */
+.hero::before,
+.hero::after {
+  display: none !important;
+  content: none !important;
+}
+
+/* Keep invitation text above the artwork */
+.hero-content {
+  position: relative;
+  z-index: 5;
+  width: 100%;
+  max-width: 900px;
+  margin: auto;
+  padding: 35px 18px;
+  box-sizing: border-box;
+}
+
+.hero .bismillah,
+.hero h1,
+.hero .subtitle,
+.hero .tagline,
+.hero .hero-date {
+  position: relative;
+  z-index: 5;
+  text-shadow: 0 2px 12px rgba(0,0,0,.65);
+}
+
+.hero h1 {
+  color: #ffe6a5;
+  font-size: clamp(38px, 6vw, 72px);
+}
+
+.hero .bismillah {
+  color: #ffe4a0;
+}
+
+.hero .hero-date {
+  color: #ffdf91;
+}
+
+/* Mobile layout */
+@media (max-width: 600px) {
+  .hero {
+    min-height: 100svh;
+    background-position: center center !important;
+    padding: 35px 8px;
+  }
+
+  .hero-content {
+    padding: 25px 12px;
+  }
+
+  .hero h1 {
+    font-size: clamp(32px, 9vw, 46px);
+    line-height: 1.2;
+  }
+}
+
+/* FINAL HERO POSITION ADJUSTMENTS */
+
+/* Hide the old crescent emoji */
+.hero .moon {
+  display: none !important;
+}
+
+/* Move Arabic Bismillah slightly downward */
+.hero .bismillah {
+  position: relative;
+  top: 18px;
+}
+
+/* Keep text above the background */
+.hero .hero-content {
+  position: relative;
+  z-index: 5;
+}
+
+/* Remove the two animated decorative lanterns */
+.hero .lantern,
+.hero .lantern-left,
+.hero .lantern-right {
+  display: none !important;
+}
+
+/* ELEGANT ARABIC CALLIGRAPHY NAVBAR LOGO */
+
+.navbar .logo {
+  font-family: 'Amiri', serif !important;
+  font-size: 30px !important;
+  font-weight: 700;
+  direction: rtl;
+  color: #f3d58e !important;
+  line-height: 1.8;
+  letter-spacing: 1px;
+  text-shadow:
+    0 0 8px rgba(232, 194, 112, .45),
+    0 0 18px rgba(232, 194, 112, .2);
+  padding: 5px 12px;
+}
+
+/* ELEGANT NIKAH HERO TYPOGRAPHY */
+
+/* Move Arabic Bismillah slightly down */
+.hero .bismillah {
+  position: relative;
+  top: 15px;
+  text-align: center;
+  font-family: 'Amiri', serif;
+  line-height: 1.9;
+}
+
+/* Calligraphic wedding names */
+.hero h1 {
+  font-family: 'Great Vibes', cursive !important;
+  font-size: clamp(48px, 7vw, 76px);
+  font-weight: 400;
+  line-height: 1.35;
+  color: #ffe6ad;
+  text-align: center;
+  margin: 20px auto;
+  text-shadow: 0 3px 15px rgba(0,0,0,.35);
+}
+
+/* Centre the romantic tagline */
+.hero .tagline {
+  display: block;
+  width: 100%;
+  text-align: center !important;
+  margin: 22px auto;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(19px, 3vw, 25px);
+  color: #fff0cf;
+  font-style: italic;
+}
+
+/* Mobile adjustments */
+@media (max-width: 600px) {
+  .hero h1 {
+    font-size: 49px;
+  }
+
+  .hero .bismillah {
+    top: 16px;
+  }
+
+  .hero .tagline {
+    font-size: 19px;
+  }
+}
+
+/* MOBILE NIKAH WELCOME SCREEN */
+
+@media screen and (max-width: 600px) {
+
+  .hero {
+    min-height: 100svh;
+    padding: 35px 14px;
+    box-sizing: border-box;
+    background-position: center center !important;
+    text-align: center;
+  }
+
+  .hero-content {
+    width: 100%;
+    max-width: 100%;
+    padding: 20px 8px;
+    margin: auto;
+    text-align: center;
+  }
+
+  /* Arabic Bismillah */
+  .hero .bismillah {
+    position: relative;
+    top: 20px;
+    font-family: 'Amiri', serif;
+    font-size: 30px;
+    line-height: 1.9;
+    text-align: center;
+    margin: 12px auto 28px;
+  }
+
+  /* Groom and bride names */
+  .hero h1 {
+    font-family: 'Great Vibes', cursive !important;
+    font-size: clamp(43px, 12vw, 54px);
+    font-weight: 400;
+    line-height: 1.4;
+    text-align: center;
+    margin: 15px auto;
+    color: #ffe6ad;
+  }
+
+  /* Two souls tagline */
+  .hero .tagline {
+    display: block;
+    width: 100%;
+    text-align: center !important;
+    margin: 22px auto;
+    font-size: 19px;
+    line-height: 1.6;
+    font-style: italic;
+  }
+
+  /* Wedding date */
+  .hero .hero-date {
+    text-align: center;
+    font-size: 13px;
+    letter-spacing: 3px;
+    margin: 22px auto;
+  }
+}
+
+/* COMPACT MOBILE NIKAH WELCOME SCREEN */
+
+@media screen and (max-width: 600px) {
+
+  .hero {
+    min-height: 100svh;
+    padding: 15px 10px;
+    box-sizing: border-box;
+    background-position: center center !important;
+  }
+
+  .hero-content {
+    width: 100%;
+    padding: 0 10px;
+    margin: 0 auto;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+  }
+
+  /* Arabic text */
+  .hero .bismillah {
+    top: 12px;
+    margin: 4px auto 10px;
+    font-size: 25px;
+    line-height: 1.5;
+  }
+
+  /* Small introductory line */
+  .hero .subtitle {
+    margin: 5px auto;
+    font-size: 10px;
+    letter-spacing: 2px;
+    line-height: 1.4;
+  }
+
+  /* Couple's names */
+  .hero h1 {
+    font-family: 'Great Vibes', cursive !important;
+    font-size: clamp(36px, 10vw, 43px);
+    line-height: 1.15;
+    white-space: nowrap;
+    margin: 5px auto;
+    width: 100%;
+    text-align: center;
+  }
+
+  /* Ampersand */
+  .hero .ampersand {
+    font-size: 30px;
+    margin: 0 auto;
+    line-height: 1.1;
+  }
+
+  /* Romantic tagline */
+  .hero .tagline {
+    font-size: 17px;
+    line-height: 1.35;
+    margin: 8px auto;
+    text-align: center;
+  }
+
+  /* Wedding date */
+  .hero .hero-date {
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin: 10px auto;
+  }
+}
+
+/* MOBILE ISLAMIC INVITATION SECTION */
+
+@media screen and (max-width: 600px) {
+
+  #invitation.invitation-section {
+    background: #063b2e !important;
+    padding: 18px 10px 35px;
+    min-height: 100svh;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .invitation-card {
+    position: relative;
+    width: 100%;
+    min-height: 720px;
+    box-sizing: border-box;
+    padding: 145px 22px 35px;
+    text-align: center;
+    overflow: hidden;
+
+    background:
+      radial-gradient(ellipse at center, #07503b, #002c21);
+
+    border: 3px solid #d6ad55;
+    outline: 1px solid #d6ad55;
+    outline-offset: -10px;
+  }
+
+  .invitation-card::before {
+    content: "";
+    position: absolute;
+    top: -65px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 115%;
+    height: 190px;
+    border: 8px solid #d6ad55;
+    border-radius: 0 0 50% 50%;
+    box-shadow: 0 0 12px rgba(214,173,85,.3);
+  }
+
+  .invitation-label {
+    color: #e9c879;
+    font-size: 13px;
+    letter-spacing: 2.5px;
+    line-height: 1.8;
+    margin: 0 auto 20px;
+  }
+
+  .invitation-divider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin: 20px auto;
+    color: #e5bf69;
+    max-width: 260px;
+  }
+
+  .invitation-divider::before,
+  .invitation-divider::after {
+    content: "";
+    height: 1px;
+    flex: 1;
+    background: #d6ad55;
+  }
+
+  .invitation-divider span {
+    font-size: 24px;
+  }
+
+  .invitation-title {
+    color: #f0cc7b;
+    font-family: Georgia, serif;
+    font-size: 39px;
+    font-weight: 500;
+    line-height: 1.3;
+    margin: 25px auto;
+  }
+
+  .invitation-text {
+    color: #fff1d6;
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    line-height: 1.8;
+    max-width: 330px;
+    margin: 25px auto;
+  }
+
+  .invitation-mosque {
+    color: #edc36a;
+    font-size: 65px;
+    margin: 35px auto 0;
+    text-shadow: 0 0 15px rgba(237,195,106,.5);
+  }
+}
+
+/* CLEAN SINGLE GOLDEN BORDER — MOBILE */
+@media (max-width: 600px) {
+  #invitation {
+    border: none !important;
+    outline: none !important;
+    box-shadow: none !important;
+    margin: 6px;
+  }
+
+  #invitation .invitation-card {
+    border: 1.5px solid #d6ad55 !important;
+    outline: none !important;
+    box-shadow: none !important;
+  }
+
+  #invitation .invitation-card::before,
+  #invitation .invitation-card::after {
+    content: none !important;
+    display: none !important;
+    border: none !important;
+    box-shadow: none !important;
+  }
+}
+
+
+
+/* FAMILIES — EMERALD GREEN WITH SINGLE GOLD BORDER */
+@media screen and (max-width: 600px) {
+
+  #families {
+    background: #063b2e !important;
+    border: 1.5px solid #d6ad55 !important;
+    outline: none !important;
+    box-shadow: none !important;
+    margin: 6px;
+    box-sizing: border-box;
+  }
+
+  #families::before,
+  #families::after {
+    content: none !important;
+    display: none !important;
+  }
+
+  #families .family-card {
+    background: #084333 !important;
+    border: 1px solid #d6ad55 !important;
+    box-shadow: none !important;
+  }
+
+  #families h2,
+  #families .family-card h3 {
+    color: #e8c77e !important;
+  }
+
+  #families p {
+    color: #fff1d6 !important;
+  }
+}
+
+
+/* EMERALD & GOLD — FAMILIES SECTION */
+@media screen and (max-width: 600px) {
+
+  #families {
+    background: #063b2e !important;
+    color: #f8edcf !important;
+    padding: 65px 18px !important;
+    border: 1.5px solid #d6ad55 !important;
+    outline: none !important;
+    box-shadow: none !important;
+  }
+
+  #families h2 {
+    color: #e2bd70 !important;
+  }
+
+  #families .family-card {
+    background: #084333 !important;
+    border: 1.5px solid #d6ad55 !important;
+    border-radius: 12px !important;
+    box-shadow: none !important;
+    color: #f8edcf !important;
+    padding: 28px 18px !important;
+  }
+
+  #families .family-card h3,
+  #families .family-card h4 {
+    color: #e8c77e !important;
+  }
+
+  #families .family-card p {
+    color: #fff1d6 !important;
+    line-height: 1.8;
+  }
+}
+
+/* FAMILY SECTION — MATCH PAGE 2 */
+@media screen and (max-width: 600px) {
+
+  #families.families-section {
+    background: #063b2e !important;
+    color: #fff1d6 !important;
+    border: 2px solid #d6b36b !important;
+    outline: none !important;
+    box-shadow: none !important;
+    margin: 10px;
+    padding: 65px 20px !important;
+    box-sizing: border-box;
+    text-align: center;
+  }
+
+  #families.families-section h2,
+  #families.families-section h3 {
+    color: #e8c77e !important;
+  }
+
+  #families.families-section .section-label,
+  #families.families-section p {
+    color: #fff1d6 !important;
+  }
+
+  #families.families-section .family-card {
+    background: #084333 !important;
+    border: 1px solid #d6b36b !important;
+    border-radius: 10px;
+    padding: 28px 18px;
+    margin: 28px 0;
+    box-shadow: none !important;
+  }
+}
+
+/* FORCE SINGLE GOLDEN BORDER — NIKAH COUNTDOWN */
+@media screen and (max-width: 600px) {
+
+  section#date.countdown-section {
+    border: 2px solid #d6b36b !important;
+    outline: none !important;
+    box-shadow: none !important;
+    margin: 6px !important;
+    background: #063b2e !important;
+    box-sizing: border-box !important;
+  }
+
+  section#date.countdown-section::before,
+  section#date.countdown-section::after {
+    content: none !important;
+    display: none !important;
+  }
+}
+/* CONSISTENT GOLDEN BORDER FOR ALL SECTIONS */
+@media screen and (max-width: 600px) {
+  body > section,
+  main section {
+    box-shadow: inset 0 0 0 2px #d6b36b !important;
+    box-sizing: border-box !important;
+  }
+}
+/* FINAL CLOSING PAGE — EMERALD GREEN */
+#closing,
+#closing #rsvp {
+  background: #073b30 !important;
+  background-image: radial-gradient(circle at center, #155343, #032820) !important;
+  color: #f8f1df !important;
+}
+
+/* Keep closing page text readable */
+#closing h2,
+#closing h3,
+#closing p,
+#closing label {
+  color: #f8f1df !important;
+}
+
+/* ELEGANT GOLD RSVP OPTIONS */
+
+.attendance-label {
+  display: block;
+  text-align: center;
+  color: #e8c77e;
+  margin: 20px 0 12px;
+}
+
+.attendance-options {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin: 15px 0 25px;
+}
+
+.attendance-option {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 9px;
+  padding: 18px 7px;
+  border: 1px solid #d6b36b;
+  border-radius: 12px;
+  background: rgba(0,0,0,0.15);
+  color: #f8f1df;
+  cursor: pointer;
+}
+
+.attendance-option input {
+  accent-color: #d6b36b;
+  width: 17px;
+  height: 17px;
+}
+
+.attendance-option span {
+  font-size: 25px;
+  color: #e8c77e;
+}
+
+.attendance-option small {
+  color: #f8f1df;
+  font-size: 11px;
+}
+
+.attendance-option:has(input:checked) {
+  background: rgba(214,179,107,0.2);
+  border: 2px solid #e8c77e;
+}
+.petal {
+  position: fixed;
+  top: -30px;
+  background: #fff;
+  width: 12px;
+  height: 18px;
+  border-radius: 100% 0 100% 0;
+  opacity: 0.85;
+  pointer-events: none;
+  z-index: 9999;
+  animation: fall linear forwards;
+}
+
+@keyframes fall {
+  0% {
+    transform: translateY(-30px) rotate(0deg);
+  }
+  100% {
+    transform: translateY(110vh) rotate(720deg);
+  }
+}
+.flower-petal {
+  position: fixed;
+  top: -30px;
+  left: 0;
+  width: 14px;
+  height: 20px;
+  background: white;
+  border-radius: 80% 0 80% 0;
+  box-shadow: 0 0 5px rgba(255,255,255,0.8);
+  pointer-events: none;
+  z-index: 999999;
+  animation: petalFall 8s linear forwards;
+}
+
+@keyframes petalFall {
+  0% {
+    transform: translateY(0) rotate(0deg);
+  }
+  100% {
+    transform: translateY(110vh) rotate(720deg);
+  }
+}
+
+/* =====================================
+   WHITE FLOWER PETALS — ALL SECTIONS
+===================================== */
+
+#petal-container {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 99999;
+}
+
+#petal-container .flower-petal {
+  position: absolute;
+  top: -28px;
+  left: 0;
+  display: block;
+  width: 13px;
+  height: 19px;
+  background: rgba(255, 255, 255, 0.96);
+  border-radius: 85% 0 85% 0;
+  box-shadow: 0 0 5px rgba(255, 255, 255, 0.65);
+  pointer-events: none;
+
+  animation-name: flowerPetalFall;
+  animation-timing-function: linear;
+  animation-fill-mode: forwards;
+
+  will-change: transform;
+}
+
+@keyframes flowerPetalFall {
+  0% {
+    transform: translate3d(0, -30px, 0) rotate(0deg);
+  }
+
+  50% {
+    transform: translate3d(35px, 50vh, 0) rotate(360deg);
+  }
+
+  100% {
+    transform: translate3d(-25px, 110vh, 0) rotate(720deg);
+  }
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  #petal-container {
+    display: none;
+  }
+}
+/* FLOATING WEDDING MUSIC BUTTON */
+
+.music-button {
+  position: fixed;
+  bottom: 22px;
+  right: 18px;
+  z-index: 100000;
+
+  padding: 12px 20px;
+
+  background: linear-gradient(
+    135deg,
+    #f6dfaa,
+    #c99b4e
+  );
+
+  color: #073b30;
+  border: 1px solid #ffe8b5;
+  border-radius: 30px;
+
+  font-family: 'Poppins', sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+
+  cursor: pointer;
+
+  box-shadow: 0 4px 18px rgba(0,0,0,0.3);
+  transition: 0.3s ease;
+}
+
+.music-button:hover {
+  transform: scale(1.06);
+}
+
+@media (max-width: 600px) {
+  .music-button {
+    bottom: 15px;
+    right: 12px;
+    padding: 10px 16px;
+  }
+}
+
+
+/* =========================================
+   LIGHT SKY-BLUE THEME — BACKGROUNDS ONLY
+   Original layout, typography, content and
+   animations are preserved.
+========================================= */
+:root {
+  --green: #79c9f5;
+  --dark: #174f78;
+  --ivory: #f5ecd9;
+  --text: #f8efd9;
+}
+html, body {
+  background: #79c9f5 !important;
+}
+body {
+  background: linear-gradient(180deg, #8bd4fa 0%, #65b9ed 52%, #8bd4fa 100%) !important;
+}
+.navbar, .language-switcher {
+  background: rgba(29, 105, 157, 0.97) !important;
+}
+#invitation, #date, #families, #events, #location, #venues,
+#blessings, #original-card, #closing, #rsvp, #closing #rsvp {
+  background: linear-gradient(145deg, #91d8fb 0%, #72c5f2 52%, #9cdefb 100%) !important;
+  background-color: #79c9f5 !important;
+}
+.hero {
+  background:
+    linear-gradient(rgba(25, 105, 160, 0.08), rgba(25, 105, 160, 0.12)),
+    url("hero-bg-lightblue.png?v=1") center center / cover no-repeat !important;
+}
+.family-card, .event-card, .venue-card, .countdown-card, .dua-card,
+.original-card, #rsvpForm, .invitation-card, .countdown-box,
+.attendance-option {
+  background-color: rgba(28, 91, 137, 0.72) !important;
+  background-image: none;
+}
+#rsvpForm input, #rsvpForm select {
+  background: #245f89 !important;
+}
+#closing, #closing #rsvp {
+  background: linear-gradient(145deg, #91d8fb, #72c5f2, #9cdefb) !important;
+}
