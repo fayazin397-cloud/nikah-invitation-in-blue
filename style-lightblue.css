@@ -1733,45 +1733,224 @@ footer {
 }
 
 
+
 /* =========================================
-   LIGHT SKY-BLUE THEME — BACKGROUNDS ONLY
-   Original layout, typography, content and
-   animations are preserved.
+   FINAL LIGHT SKY-BLUE & GOLD NIKAH THEME
+   Keeps existing layout, animations and design
 ========================================= */
+
 :root {
   --green: #79c9f5;
   --dark: #174f78;
-  --ivory: #f5ecd9;
-  --text: #f8efd9;
+  --gold: #b88935;
+  --ivory: #fffaf0;
+  --text: #173d59;
 }
-html, body {
-  background: #79c9f5 !important;
-}
+
+/* Main page background */
+html,
 body {
-  background: linear-gradient(180deg, #8bd4fa 0%, #65b9ed 52%, #8bd4fa 100%) !important;
+  background: #79c9f5 !important;
+  color: #173d59 !important;
 }
-.navbar, .language-switcher {
-  background: rgba(29, 105, 157, 0.97) !important;
+
+body {
+  background: linear-gradient(
+    180deg,
+    #b9e7ff 0%,
+    #8bd4fa 50%,
+    #b9e7ff 100%
+  ) !important;
 }
-#invitation, #date, #families, #events, #location, #venues,
-#blessings, #original-card, #closing, #rsvp, #closing #rsvp {
-  background: linear-gradient(145deg, #91d8fb 0%, #72c5f2 52%, #9cdefb 100%) !important;
-  background-color: #79c9f5 !important;
+
+/* Navigation bars */
+.navbar,
+.language-switcher {
+  background: #e2f4ff !important;
+  border-bottom: 1px solid #c49a50 !important;
 }
+
+.navbar a,
+.navbar .logo,
+.language-switcher button {
+  color: #174f78 !important;
+}
+
+/* All main sections */
+#invitation,
+#date,
+#families,
+#events,
+#location,
+#venues,
+#blessings,
+#original-card,
+#closing,
+#rsvp,
+.countdown-section {
+  background: linear-gradient(
+    145deg,
+    #c8ecff 0%,
+    #a4dcf8 55%,
+    #d9f2ff 100%
+  ) !important;
+  color: #173d59 !important;
+}
+
+/* Section headings and ordinary text */
+section h2,
+section h3,
+section h4,
+section p,
+section .section-label,
+section .events-intro,
+section .venue-intro {
+  color: #174f78 !important;
+}
+
+/* Gold decorative accents */
+.gold-line,
+.invitation-divider::before,
+.invitation-divider::after {
+  background-color: #bd9145 !important;
+}
+
+h1,
+h2,
+h3,
+.subtitle,
+.section-label,
+.event-date,
+.event-time {
+  color: #a87928 !important;
+}
+
+/* Hero background image */
 .hero {
   background:
-    linear-gradient(rgba(25, 105, 160, 0.08), rgba(25, 105, 160, 0.12)),
-    url("hero-bg-lightblue.png?v=1") center center / cover no-repeat !important;
+    linear-gradient(
+      rgba(255, 255, 255, 0.04),
+      rgba(255, 255, 255, 0.04)
+    ),
+    url("hero-bg-lightblue.png?v=5")
+    center center / cover no-repeat !important;
 }
-.family-card, .event-card, .venue-card, .countdown-card, .dua-card,
-.original-card, #rsvpForm, .invitation-card, .countdown-box,
+
+/* Cards */
+.family-card,
+.event-card,
+.venue-card,
+.dua-card,
+.original-card,
+.invitation-card,
+.countdown-box,
+.attendance-option,
+#rsvpForm {
+  background: rgba(239, 249, 255, 0.88) !important;
+  border: 1px solid #c49a50 !important;
+  color: #173d59 !important;
+  box-shadow: 0 8px 25px rgba(38, 104, 145, 0.12) !important;
+}
+
+/* Card headings and text */
+.family-card h3,
+.event-card h3,
+.venue-card h3,
+.venue-card h4,
+.dua-card h3,
+.invitation-title {
+  color: #a87928 !important;
+}
+
+.family-card p,
+.event-card p,
+.venue-card p,
+.dua-card p,
+.invitation-text,
+.attendance-option small {
+  color: #173d59 !important;
+}
+
+/* Countdown */
+.countdown-section {
+  background: linear-gradient(
+    145deg,
+    #c8ecff,
+    #a4dcf8
+  ) !important;
+}
+
+.countdown-box span,
+.countdown-box small {
+  color: #174f78 !important;
+}
+
+/* RSVP form */
+#rsvpForm label,
+.attendance-label {
+  color: #174f78 !important;
+}
+
+#rsvpForm input,
+#rsvpForm select {
+  background: #ffffff !important;
+  color: #173d59 !important;
+  border: 1px solid #bd9145 !important;
+}
+
 .attendance-option {
-  background-color: rgba(28, 91, 137, 0.72) !important;
-  background-image: none;
+  color: #173d59 !important;
 }
-#rsvpForm input, #rsvpForm select {
-  background: #245f89 !important;
+
+.attendance-option span {
+  color: #a87928 !important;
 }
-#closing, #closing #rsvp {
-  background: linear-gradient(145deg, #91d8fb, #72c5f2, #9cdefb) !important;
+
+/* Buttons */
+.gold-button,
+#rsvpForm button {
+  background: linear-gradient(
+    135deg,
+    #f3d99f,
+    #c49a50
+  ) !important;
+  color: #173d59 !important;
+  border: 1px solid #a87928 !important;
 }
+
+/* Dua and Arabic text */
+.arabic-dua,
+.invitation-mosque {
+  color: #a87928 !important;
+}
+
+/* Footer */
+footer {
+  background: #e2f4ff !important;
+  color: #174f78 !important;
+  border-top: 1px solid #c49a50 !important;
+}
+
+/* Preserve mobile layout */
+@media (max-width: 600px) {
+  .hero {
+    background-position: center center !important;
+  }
+
+  #invitation,
+  #families,
+  #date,
+  #events,
+  #venues,
+  #blessings,
+  #closing,
+  #rsvp {
+    background: linear-gradient(
+      145deg,
+      #c8ecff,
+      #a4dcf8,
+      #d9f2ff
+    ) !important;
+  }
+}
+
