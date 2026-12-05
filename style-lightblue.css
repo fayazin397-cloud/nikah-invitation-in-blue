@@ -2145,3 +2145,59 @@ footer {
   }
 }
 
+/* COUNTDOWN PAGE — SKY BLUE WITH GOLDEN BORDER */
+
+section#date.countdown-section {
+  background: linear-gradient(
+    145deg,
+    #c8ecff,
+    #a4dcf8,
+    #d9f2ff
+  ) !important;
+
+  background-color: #b9e7ff !important;
+  border: 4px solid #c49a50 !important;
+  outline: 2px solid #e8c77e !important;
+  outline-offset: -10px !important;
+  box-shadow: none !important;
+  color: #174f78 !important;
+}
+
+/* Inner countdown card */
+#date .countdown-card {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+/* Countdown boxes */
+#date .countdown-box {
+  background: #eaf7ff !important;
+  border: 2px solid #c49a50 !important;
+  box-shadow: none !important;
+}
+
+#date .countdown-box span,
+#date .countdown-box small {
+  color: #174f78 !important;
+}
+
+/* Headings and text */
+#date h2,
+#date h3,
+#date p,
+#date .section-label {
+  color: #174f78 !important;
+}
+
+/* Gold decorative divider */
+#date .countdown-divider::before,
+#date .countdown-divider::after {
+  background: #c49a50 !important;
+}
+
+#date .countdown-divider span,
+#date .countdown-crescent {
+  color: #a87928 !important;
+}
+
