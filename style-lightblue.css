@@ -2086,3 +2086,62 @@ footer {
     border: 3px solid #c49a50 !important;
   }
 }
+
+/* THE BLESSED DAY IS COMING — SKY BLUE & GOLD */
+
+#date.countdown-section {
+  background: linear-gradient(
+    145deg,
+    #c8ecff 0%,
+    #a4dcf8 50%,
+    #d9f2ff 100%
+  ) !important;
+
+  border: 4px solid #c49a50 !important;
+  outline: 2px solid #e8c77e !important;
+  outline-offset: -10px !important;
+
+  color: #174f78 !important;
+  box-sizing: border-box !important;
+}
+
+/* COUNTDOWN HEADING */
+
+#date h2,
+#date h3,
+#date p,
+#date .section-label {
+  color: #174f78 !important;
+}
+
+/* GOLD ACCENTS */
+
+#date .countdown-box {
+  background: rgba(239, 249, 255, 0.95) !important;
+  border: 2px solid #c49a50 !important;
+  color: #174f78 !important;
+  box-shadow: none !important;
+}
+
+#date .countdown-box span,
+#date .countdown-box small {
+  color: #a87928 !important;
+}
+
+/* MOBILE SCREEN */
+
+@media screen and (max-width: 600px) {
+  #date.countdown-section {
+    background: linear-gradient(
+      145deg,
+      #c8ecff,
+      #a4dcf8,
+      #d9f2ff
+    ) !important;
+
+    border: 4px solid #c49a50 !important;
+    outline: 2px solid #e8c77e !important;
+    outline-offset: -10px !important;
+  }
+}
+
